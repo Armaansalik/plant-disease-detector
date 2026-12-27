@@ -16,3 +16,16 @@ Add `requirements.txt` lines for your versions, upload `app.py`, `gradcam.py`, `
 | 25 Dec | Training |
 | 26 Dec | Evaluation and app |
 | 27 Dec | Deployment, usability test on a phone, report |
+
+## Live app
+https://plant-disease-detector-b3f6tnkpmrnkylkux4lanv.streamlit.app
+
+## Data preprocessing
+PlantVillage (38 classes), split 70/15/15, images resized to 224x224.
+
+## Training
+cpu_train.py: frozen EfficientNetB0 with a new classification layer (no fine-tuning). Test accuracy: 98.28%.
+train.py is an unused GPU fine-tuning version.
+
+## App usage
+Upload one clear leaf photo to see the disease, confidence, heatmap and advice.
