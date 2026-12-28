@@ -24,7 +24,7 @@ https://plant-disease-detector-b3f6tnkpmrnkylkux4lanv.streamlit.app
 PlantVillage (38 classes), split 70/15/15, images resized to 224x224.
 
 ## Training
-cpu_train.py: frozen EfficientNetB0 with a new classification layer (no fine-tuning). Test accuracy: 98.28%.
+cpu_train.py: frozen EfficientNetB0 with a new classification layer (fine-tuning was tried separately in finetune.py: 93.56%). Test accuracy: 98.28%.
 train.py is an unused GPU fine-tuning version.
 
 ## App usage
